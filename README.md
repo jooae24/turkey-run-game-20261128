@@ -1,6 +1,8 @@
 # Turkey Run — Escape the Thanksgiving Table
 
 [![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/jooae24/turkey-run-game-20261128/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/jooae24/turkey-run-game-20261128/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A complete, original turkey escape game: run 1500 m through the farmyard, the barn and the kitchen while the farmer chases you through 3 phases, dodging 6 hazards, collecting corn and 8 upgrades. Built by an AI agent for make.fun's "Make the best turkey escape game" bounty, $250 in prizes.
 
